@@ -104,6 +104,7 @@ footer h4{margin:0 0 6px;color:#fff;font-size:15px}
 .ficha th{width:38%;color:var(--mute);font-weight:400}
 @media(max-width:600px){.ficha th,.ficha td{display:block;width:auto;padding:2px 0;border:0}.ficha tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}}
 .brand{display:flex;align-items:center;gap:10px}.nav-emb{width:40px;margin:0}.hero-emb{width:clamp(110px,14vw,150px);margin:0 0 18px}
+.copo{margin:0;border-radius:18px;overflow:hidden;min-height:220px;position:relative}.copo svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 /* carrinho */
 .shade{position:fixed;inset:0;background:#000a;z-index:40;opacity:0;pointer-events:none;transition:opacity .25s}
 .shade.on{opacity:1;pointer-events:auto}
@@ -230,6 +231,27 @@ pre.sum{white-space:pre-wrap;background:var(--card);border:1px solid var(--line)
      <h2>No copo</h2>
      <p>Castelão, Touriga Nacional e Trincadeira. Tinto DOC do Tejo da colheita de 2023, não filtrado, com 14% vol.</p>
     </div>
+    <figure class="copo" aria-label="Ilustração de um copo de vinho tinto">
+     <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" role="img" aria-hidden="true">
+      <defs>
+       <radialGradient id="cbg" cx="50%" cy="38%" r="70%"><stop offset="0" stop-color="#2b37d4"/><stop offset="1" stop-color="#0a1033"/></radialGradient>
+       <linearGradient id="vinho" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9e1b3c"/><stop offset=".55" stop-color="#5a0b25"/><stop offset="1" stop-color="#2a0412"/></linearGradient>
+       <linearGradient id="vidro" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".18" stop-color="#fff" stop-opacity=".08"/><stop offset=".82" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".35"/></linearGradient>
+       <radialGradient id="sombra"><stop offset="0" stop-color="#000" stop-opacity=".5"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="400" height="300" fill="url(#cbg)"/>
+      <path d="M128 92 A72 60 0 0 1 272 92" fill="none" stroke="#ff6a2c" stroke-width="2.5" stroke-linecap="round" opacity=".9"/>
+      <ellipse cx="200" cy="276" rx="70" ry="9" fill="url(#sombra)"/>
+      <path d="M150 70 C146 120 152 160 200 172 C248 160 254 120 250 70 Z" fill="url(#vidro)" stroke="#fff" stroke-opacity=".7" stroke-width="1.6"/>
+      <path d="M153 118 C156 150 168 164 200 170 C232 164 244 150 247 118 Z" fill="url(#vinho)"/>
+      <ellipse cx="200" cy="118" rx="47" ry="6" fill="#b42a4d"/>
+      <ellipse cx="200" cy="118" rx="47" ry="6" fill="none" stroke="#ff9db4" stroke-opacity=".5" stroke-width="1"/>
+      <path d="M163 82 C160 112 164 140 176 156" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+      <path d="M200 172 L200 262" stroke="#fff" stroke-opacity=".75" stroke-width="3"/>
+      <path d="M197 172 L197 262" stroke="#fff" stroke-opacity=".25" stroke-width="1"/>
+      <ellipse cx="200" cy="265" rx="40" ry="6" fill="#fff" fill-opacity=".18" stroke="#fff" stroke-opacity=".7" stroke-width="1.6"/>
+     </svg>
+    </figure>
    </div>
   </div>
  </section>
